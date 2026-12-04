@@ -1,2 +1,5 @@
-# MyScript
-eee
+Prywatny Serwer Plików i Mediów (LAN) (PL)
+Prywatny serwer plików i mediów w sieci lokalnej (LAN) z aplikacją okienkową na komputer, umożliwiający szybkie połączenie z telefonem przez kod QR bez dostępu do internetu. Pozwala przeglądać foldery, strumieniować wideo i muzykę, przesyłać zdjęcia oraz pliki z telefonu na PC, pobierać paczki ZIP i korzystać ze wspólnego schowka. Dostęp jest zabezpieczony kodem PIN, opcją ręcznego zatwierdzania urządzeń oraz ochroną folderów systemowych, a cały skrypt można łatwo spakować do samodzielnego pliku .exe.
+
+Private File & Media Server (LAN) (ENG)
+A private LAN file and media server with a desktop GUI that lets you connect your phone via a QR code over local Wi-Fi without using the internet. It offers a mobile web interface for browsing drives, streaming videos and music, uploading photos and files from your phone to your PC, downloading ZIP archives, and sharing a clipboard. Access is protected by a PIN, optional device approval, and system folder safeguards, and the script can be compiled into a standalone .exe file.
